@@ -22,6 +22,6 @@ test("Window Handling", async ({ page }) => {
     console.log(await page.title());
     console.log(await page.url());
     console.log(await page.url());
-    console.log(await page.url());
+    console.log(await page.title());
 
 });
