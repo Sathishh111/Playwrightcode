@@ -22,6 +22,10 @@ test("Window Handling", async ({ page }) => {
     console.log(await page.title());
     console.log(await page.url());
     console.log(await page.url());
+<<<<<<< HEAD
     console.log("Hello . Checking for conflict code");
+=======
+    console.log(await page.title());
+>>>>>>> a2f24c1 (title commit)
 
 });
