@@ -15,7 +15,7 @@ test("fileupload and download", async({page})=>{
     const filedownload =  page.waitForEvent('download');       
     await page.locator("#dl-text-btn").click();
     const filedownload1 = await filedownload;
-    
+    await filedownload1.saveAs('Downloads' + filedownload1.suggestedFilename());
 
 })
 
