@@ -4,7 +4,7 @@ test("Table",async({page})=>{
     await page.waitForTimeout(3000);
     // const row=await page.locator("tbody tr td" );
     // console.log("total rows:",await row.count())
-    // await page.waitForTimeout(3000);
+    // await page.waitForTimeout(7000);
 
     //total columns
     //   const column=await page.locator("tbody tr").first().locator("td");
