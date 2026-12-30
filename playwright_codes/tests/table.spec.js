@@ -23,7 +23,7 @@ test("Table",async({page})=>{
     // console.log(await row.innerText())
 
     //particular cell value
-    const cell = page.locator("tbody tr").nth(0).locator("td").nth(1);
+    const cell = page.locator("").nth(0).locator("td").nth(1);
     console.log(await cell.innerText())
     await page.waitForTimeout(3000);
 
