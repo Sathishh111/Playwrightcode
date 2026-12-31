@@ -1,8 +1,6 @@
 {
-  "dependencies": {
-    "allure-playwright": "^3.17.0"
-  },
   "devDependencies": {
-    "allure-commandline": "^2.46.2"
+    "allure-commandline": "^2.46.2",
+    "allure-playwright": "^3.17.0"
   }
 }
